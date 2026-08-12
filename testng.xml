@@ -1,0 +1,48 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="QABrains Suite">
+
+    <test name="Chrome URL Tests"> 
+    <parameter name="browser" value="chrome"/> 
+    <classes>
+
+    <!-- 1. Application / Basic Validation -->
+    <class name="com.qabrains.tests.URLTests"/>
+    <class name="com.qabrains.tests.SecurityTests"/>
+    <class name="com.qabrains.tests.HeaderTests"/>
+    <class name="com.qabrains.tests.FooterTests"/>
+
+    <!-- 2. Login -->
+    <class name="com.qabrains.tests.LoginTests"/>
+    <class name="com.qabrains.tests.LoginDataDrivenTest"/>
+
+    <!-- 3. Home / Products -->
+    <class name="com.qabrains.tests.HomePageTests"/>
+    <class name="com.qabrains.tests.ProductDetailsTests"/>
+
+    <!-- 4. Wishlist -->
+    <class name="com.qabrains.tests.WishlistTests"/>
+
+    <!-- 5. Cart -->
+    <class name="com.qabrains.tests.CartManagementTests"/>
+
+    <!-- 6. Checkout Information -->
+    <class name="com.qabrains.tests.CheckoutTests"/>
+
+    <!-- 7. Checkout Overview -->
+    <class name="com.qabrains.tests.CheckoutOverviewTests"/>
+
+    <!-- 8. Checkout Complete -->
+    <class name="com.qabrains.tests.CheckoutCompleteTests"/>
+
+    <!-- 9. Logout -->
+    <class name="com.qabrains.tests.LogoutTests"/>
+
+    <!-- 10. End-to-End -->
+    <class name="com.qabrains.tests.EndToEndTests"/>
+
+</classes>
+    </test> 
+
+
+</suite>
