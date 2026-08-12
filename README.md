@@ -87,3 +87,45 @@ QA_Brains_Automation
 ├── testng.xml
 ├── .gitignore
 └── README.md
+
+
+## 📊 Final Test Execution Summary
+
+The complete TestNG automation suite was executed successfully.
+
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 190 |
+| Passed | 172 |
+| Failed | 18 |
+| Skipped | 0 |
+| Pass Rate | 90.53% |
+
+### Test Coverage
+
+The automation suite covers the following areas:
+
+- URL Validation
+- Security
+- Header
+- Footer
+- Login
+- Data-Driven Login
+- Home Page
+- Product Details
+- Wishlist
+- Cart Management
+- Checkout
+- Checkout Overview
+- Checkout Complete
+- Logout
+- End-to-End Testing
+
+### Execution Result
+
+The complete suite was executed using TestNG through the configured
+`testng.xml` suite.
+
+The execution produced **172 passed tests, 18 failed tests, and 0 skipped tests**.
+The failed scenarios were reviewed against the expected application behavior
+and documented as part of the testing process.
