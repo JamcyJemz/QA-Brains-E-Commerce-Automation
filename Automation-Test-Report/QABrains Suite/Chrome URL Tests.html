@@ -1,0 +1,1704 @@
+<html>
+<head>
+<title>TestNG:  Chrome URL Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Chrome URL Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>172/18/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Aug 12 18:38:58 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>2133 seconds (2133848 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 2, test@qabrains.com, Password123, , Smith, , Value accepted, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 2 expected [Value accepted] but found [Accepted]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1572885632", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1572885632'><pre>java.lang.AssertionError: Checkout validation failed for row 2 expected [Value accepted] but found [Accepted]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>6</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 8, test@qabrains.com, Password123, , , , All mandatory field validations, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 8 expected [All mandatory field validations] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1148687255", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1148687255'><pre>java.lang.AssertionError: Checkout validation failed for row 8 expected [All mandatory field validations] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 5, test@qabrains.com, Password123, , Smith, 560001, First Name validation, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 5 expected [First Name validation] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace562908748", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace562908748'><pre>java.lang.AssertionError: Checkout validation failed for row 5 expected [First Name validation] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 13, test@qabrains.com, Password123, John, Smith99, 560001, Invalid Last Name rejected, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 13 expected [Invalid Last Name rejected] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1295474486", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1295474486'><pre>java.lang.AssertionError: Checkout validation failed for row 13 expected [Invalid Last Name rejected] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>11</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 16, test@qabrains.com, Password123, John, Smith, ABCDE, Invalid Zip Code rejected, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 16 expected [Invalid Zip Code rejected] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace832304986", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace832304986'><pre>java.lang.AssertionError: Checkout validation failed for row 16 expected [Invalid Zip Code rejected] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>4</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingDropdownSearch()'><b>verifySortingDropdownSearch</b><br>Test class: com.qabrains.tests.HomePageTests<br>Parameters: 2, Z, Z to A (Descending)</td>
+<td><div><pre>java.lang.AssertionError: Sorting dropdown search validation failed for: Z expected [Z to A (Descending)] but found [No framework found.]
+	at com.qabrains.tests.HomePageTests.verifySortingDropdownSearch(HomePageTests.java:285)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace723318649", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace723318649'><pre>java.lang.AssertionError: Sorting dropdown search validation failed for: Z expected [Z to A (Descending)] but found [No framework found.]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.HomePageTests.verifySortingDropdownSearch(HomePageTests.java:285)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 10, TEST@QABRAINS.COM, Password123, Login successful</td>
+<td><div><pre>java.lang.AssertionError: Login validation failed. expected [Login successful] but found [Password matched but email is incorrect]
+	at com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel(LoginDataDrivenTest.java:96)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2058293002", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2058293002'><pre>java.lang.AssertionError: Login validation failed. expected [Login successful] but found [Password matched but email is incorrect]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel(LoginDataDrivenTest.java:96)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>2</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 11, TeSt@QaBrAiNs.CoM, Password123, Login successful</td>
+<td><div><pre>java.lang.AssertionError: Login validation failed. expected [Login successful] but found [Password matched but email is incorrect]
+	at com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel(LoginDataDrivenTest.java:96)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace176807616", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace176807616'><pre>java.lang.AssertionError: Login validation failed. expected [Login successful] but found [Password matched but email is incorrect]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel(LoginDataDrivenTest.java:96)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>2</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 6, test@qabrains.com, Password123, John, , 560001, Last Name validation, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 6 expected [Last Name validation] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1949022178", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1949022178'><pre>java.lang.AssertionError: Checkout validation failed for row 6 expected [Last Name validation] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>17</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyLogoutUsingKeyboardNavigation()'><b>verifyLogoutUsingKeyboardNavigation</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td><div><pre>java.lang.AssertionError: Logout using keyboard navigation failed. expected [true] but found [false]
+	at com.qabrains.tests.LogoutTests.verifyLogoutUsingKeyboardNavigation(LogoutTests.java:280)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1034771239", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1034771239'><pre>java.lang.AssertionError: Logout using keyboard navigation failed. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.qabrains.tests.LogoutTests.verifyLogoutUsingKeyboardNavigation(LogoutTests.java:280)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>23</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 14, test@qabrains.com, Password123, @#$%^, Smith, 560001, Invalid First Name rejected, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 14 expected [Invalid First Name rejected] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1219524416", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1219524416'><pre>java.lang.AssertionError: Checkout validation failed for row 14 expected [Invalid First Name rejected] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 15, test@qabrains.com, Password123, John, !@#$, 560001, Invalid Last Name rejected, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 15 expected [Invalid Last Name rejected] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace548301118", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace548301118'><pre>java.lang.AssertionError: Checkout validation failed for row 15 expected [Invalid Last Name rejected] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 3, test@qabrains.com, Password123, , , 560001, Value accepted, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 3 expected [Value accepted] but found [Accepted]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace11047161", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace11047161'><pre>java.lang.AssertionError: Checkout validation failed for row 3 expected [Value accepted] but found [Accepted]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>17</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingDropdownSearch()'><b>verifySortingDropdownSearch</b><br>Test class: com.qabrains.tests.HomePageTests<br>Parameters: 7, P, Low to High (Price), High to Low (Price)</td>
+<td><div><pre>java.lang.AssertionError: Sorting dropdown search validation failed for: P expected [Low to High (Price), High to Low (Price)] but found [No framework found.]
+	at com.qabrains.tests.HomePageTests.verifySortingDropdownSearch(HomePageTests.java:285)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1317389911", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1317389911'><pre>java.lang.AssertionError: Sorting dropdown search validation failed for: P expected [Low to High (Price), High to Low (Price)] but found [No framework found.]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.HomePageTests.verifySortingDropdownSearch(HomePageTests.java:285)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>4</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingDropdownSearch()'><b>verifySortingDropdownSearch</b><br>Test class: com.qabrains.tests.HomePageTests<br>Parameters: 8, Price, Low to High (Price), High to Low (Price)</td>
+<td><div><pre>java.lang.AssertionError: Sorting dropdown search validation failed for: Price expected [Low to High (Price), High to Low (Price)] but found [No framework found.]
+	at com.qabrains.tests.HomePageTests.verifySortingDropdownSearch(HomePageTests.java:285)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace819023748", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace819023748'><pre>java.lang.AssertionError: Sorting dropdown search validation failed for: Price expected [Low to High (Price), High to Low (Price)] but found [No framework found.]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.HomePageTests.verifySortingDropdownSearch(HomePageTests.java:285)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>4</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 1, test@qabrains.com, Password123, John, , , Value accepted, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 1 expected [Value accepted] but found [Accepted]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1545181932", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1545181932'><pre>java.lang.AssertionError: Checkout validation failed for row 1 expected [Value accepted] but found [Accepted]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>8</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 7, test@qabrains.com, Password123, John, Smith, , Zip Code validation, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 7 expected [Zip Code validation] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1979612265", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1979612265'><pre>java.lang.AssertionError: Checkout validation failed for row 7 expected [Zip Code validation] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>6</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 12, test@qabrains.com, Password123, John123, Smith, 560001, Invalid First Name rejected, </td>
+<td><div><pre>java.lang.AssertionError: Checkout validation failed for row 12 expected [Invalid First Name rejected] but found [Validation displayed]
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1216367615", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1216367615'><pre>java.lang.AssertionError: Checkout validation failed for row 12 expected [Invalid First Name rejected] but found [Validation displayed]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel(CheckoutTests.java:584)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>15</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyCancelButtonDisplayed()'><b>verifyCancelButtonDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyLogoutAfterPageRefresh()'><b>verifyLogoutAfterPageRefresh</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.WishlistTests.verifyWishlistIconDisplayed()'><b>verifyWishlistIconDisplayed</b><br>Test class: com.qabrains.tests.WishlistTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.WishlistTests@59a008ba</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyAddToCartForAllProducts()'><b>verifyAddToCartForAllProducts</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>10</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyUnitPriceDisplayed()'><b>verifyUnitPriceDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyQuantityDoesNotGoBelowOneForAllProducts()'><b>verifyQuantityDoesNotGoBelowOneForAllProducts</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>13</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyDefaultQuantity()'><b>verifyDefaultQuantity</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyBrowserBackNavigation()'><b>verifyBrowserBackNavigation</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyMiddleProductCanBeRemoved()'><b>verifyMiddleProductCanBeRemoved</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>24</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyFinishCompletesCheckout()'><b>verifyFinishCompletesCheckout</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>7</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.SecurityTests.verifyUserSessionAfterLogin()'><b>verifyUserSessionAfterLogin</b><br>Test class: com.qabrains.tests.SecurityTests</td>
+<td></td>
+<td>8</td>
+<td>com.qabrains.tests.SecurityTests@1efe439d</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyProductTotalDisplayed()'><b>verifyProductTotalDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyAllAddToCartButtonsClickable()'><b>verifyAllAddToCartButtonsClickable</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyLogoutOptionDisplayed()'><b>verifyLogoutOptionDisplayed</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutCompleteTests.verifyOrderConfirmationDescriptionDisplayed()'><b>verifyOrderConfirmationDescriptionDisplayed</b><br>Test class: com.qabrains.tests.CheckoutCompleteTests</td>
+<td></td>
+<td>7</td>
+<td>com.qabrains.tests.CheckoutCompleteTests@172b013</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCartBadgeAfterAddingOneProduct()'><b>verifyCartBadgeAfterAddingOneProduct</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 19, test@qabrains.com, Password123, John, Smith, 560001, Continue using Enter, </td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyPlusButtonIncreasesQuantity()'><b>verifyPlusButtonIncreasesQuantity</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyPriceLabelDisplayed()'><b>verifyPriceLabelDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>44</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyRepeatedAddToCartClicks()'><b>verifyRepeatedAddToCartClicks</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>14</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 7, , Password123, Email is a required field</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutCompleteTests.verifyContinueShoppingNavigatesToProducts()'><b>verifyContinueShoppingNavigatesToProducts</b><br>Test class: com.qabrains.tests.CheckoutCompleteTests</td>
+<td></td>
+<td>29</td>
+<td>com.qabrains.tests.CheckoutCompleteTests@172b013</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyOrderByDropdownDisplayed()'><b>verifyOrderByDropdownDisplayed</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyLoginPageLoaded()'><b>verifyLoginPageLoaded</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyMultipleMinusClicks()'><b>verifyMultipleMinusClicks</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyPriceSummaryDisplayed()'><b>verifyPriceSummaryDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>22</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutCompleteTests.verifyCheckoutCompletePageDisplayed()'><b>verifyCheckoutCompletePageDisplayed</b><br>Test class: com.qabrains.tests.CheckoutCompleteTests</td>
+<td></td>
+<td>20</td>
+<td>com.qabrains.tests.CheckoutCompleteTests@172b013</td></tr>
+<tr>
+<td title='com.qabrains.tests.HeaderTests.verifyHeaderLinks()'><b>verifyHeaderLinks</b><br>Test class: com.qabrains.tests.HeaderTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HeaderTests@be68757</td></tr>
+<tr>
+<td title='com.qabrains.tests.FooterTests.verifySupportEmailLink()'><b>verifySupportEmailLink</b><br>Test class: com.qabrains.tests.FooterTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.FooterTests@5be46f9d</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyWishlistButtonClickable()'><b>verifyWishlistButtonClickable</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyPageTitle()'><b>verifyPageTitle</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.WishlistTests.verifyWishlistAddSuccessMessage()'><b>verifyWishlistAddSuccessMessage</b><br>Test class: com.qabrains.tests.WishlistTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.WishlistTests@59a008ba</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyLogoutInMultipleTabs()'><b>verifyLogoutInMultipleTabs</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.HeaderTests.verifyHeaderElementsDisplayed()'><b>verifyHeaderElementsDisplayed</b><br>Test class: com.qabrains.tests.HeaderTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HeaderTests@be68757</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyRemoveButtonDisplayed()'><b>verifyRemoveButtonDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>35</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyTotalUpdatedAfterIncreasingQuantity()'><b>verifyTotalUpdatedAfterIncreasingQuantity</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyTotalUpdatedAfterDecreasingQuantity()'><b>verifyTotalUpdatedAfterDecreasingQuantity</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>9</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyAllProductsCanBeAddedAndRemovedFromWishlist()'><b>verifyAllProductsCanBeAddedAndRemovedFromWishlist</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>89</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyProductNameDisplayed()'><b>verifyProductNameDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingDropdownSearch()'><b>verifySortingDropdownSearch</b><br>Test class: com.qabrains.tests.HomePageTests<br>Parameters: 4, Low, Low to High (Price)</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyZipCodeFieldDisplayedAndEnabled()'><b>verifyZipCodeFieldDisplayedAndEnabled</b><br>Test class: com.qabrains.tests.CheckoutTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyLastProductCanBeRemoved()'><b>verifyLastProductCanBeRemoved</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>18</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCartTitleDisplayed()'><b>verifyCartTitleDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingDropdownSearch()'><b>verifySortingDropdownSearch</b><br>Test class: com.qabrains.tests.HomePageTests<br>Parameters: 3, L, Low to High (Price)</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyProductAddedToCart()'><b>verifyProductAddedToCart</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyProductDetailsPageAfterRefresh()'><b>verifyProductDetailsPageAfterRefresh</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyPasswordMasked()'><b>verifyPasswordMasked</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 5, test@qabrains.com, WrongPassword123, Username matched but password is incorrect.</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 8, test@qabrains.com, , Password is a required field</td>
+<td></td>
+<td>1</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 17, test@qabrains.com, Password123, John, Smith, 5600A1, Accepted, </td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyProductCanBeAddedToWishlist()'><b>verifyProductCanBeAddedToWishlist</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>7</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifySuccessfulLogoutRedirectsToLogin()'><b>verifySuccessfulLogoutRedirectsToLogin</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>7</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyShippingInformationDisplayed()'><b>verifyShippingInformationDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyProductQuantityDisplayed()'><b>verifyProductQuantityDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 3, student@qabrains.com, Password123, Login successful</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.WishlistTests.verifyAllProductsCanBeAddedToWishlist()'><b>verifyAllProductsCanBeAddedToWishlist</b><br>Test class: com.qabrains.tests.WishlistTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.WishlistTests@59a008ba</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingDropdownSearch()'><b>verifySortingDropdownSearch</b><br>Test class: com.qabrains.tests.HomePageTests<br>Parameters: 1, A, A to Z (Ascending)</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyProductImageDisplayed()'><b>verifyProductImageDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>22</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyRemoveAllProducts()'><b>verifyRemoveAllProducts</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>27</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyPasswordReveal()'><b>verifyPasswordReveal</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCartBadgeAfterRemovingOneProduct()'><b>verifyCartBadgeAfterRemovingOneProduct</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>24</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.URLTests.verifyApplicationURL()'><b>verifyApplicationURL</b><br>Test class: com.qabrains.tests.URLTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.URLTests@14bee915</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyContinueShoppingDisplayed()'><b>verifyContinueShoppingDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>13</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyBrowserForwardAfterLogout()'><b>verifyBrowserForwardAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>11</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyPlusButtonIncreasesQuantity()'><b>verifyPlusButtonIncreasesQuantity</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>18</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyEmailFieldDisplayed()'><b>verifyEmailFieldDisplayed</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyAllProductCardsAreClickable()'><b>verifyAllProductCardsAreClickable</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>10</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyContinueButtonDisplayedAndEnabled()'><b>verifyContinueButtonDisplayedAndEnabled</b><br>Test class: com.qabrains.tests.CheckoutTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyBackToProductsNavigation()'><b>verifyBackToProductsNavigation</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyDirectHomepageAccessAfterLogout()'><b>verifyDirectHomepageAccessAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.WishlistTests.verifyProductRemovedFromWishlist()'><b>verifyProductRemovedFromWishlist</b><br>Test class: com.qabrains.tests.WishlistTests</td>
+<td></td>
+<td>10</td>
+<td>com.qabrains.tests.WishlistTests@59a008ba</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyProductNameDisplayed()'><b>verifyProductNameDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>20</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifySessionTerminatedAfterLogout()'><b>verifySessionTerminatedAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingDropdownSearch()'><b>verifySortingDropdownSearch</b><br>Test class: com.qabrains.tests.HomePageTests<br>Parameters: 5, H, High to Low (Price)</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.FooterTests.verifyFooterVisibility()'><b>verifyFooterVisibility</b><br>Test class: com.qabrains.tests.FooterTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.FooterTests@5be46f9d</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyProductNamesDisplayed()'><b>verifyProductNamesDisplayed</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.URLTests.verifyUpperCaseURL()'><b>verifyUpperCaseURL</b><br>Test class: com.qabrains.tests.URLTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.URLTests@14bee915</td></tr>
+<tr>
+<td title='com.qabrains.tests.FooterTests.verifyCompanyLogoLink()'><b>verifyCompanyLogoLink</b><br>Test class: com.qabrains.tests.FooterTests</td>
+<td></td>
+<td>7</td>
+<td>com.qabrains.tests.FooterTests@5be46f9d</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyMinusButtonDecreasesQuantity()'><b>verifyMinusButtonDecreasesQuantity</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCartBadgeAfterAddingAllProducts()'><b>verifyCartBadgeAfterAddingAllProducts</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>28</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.URLTests.verifyProtocol()'><b>verifyProtocol</b><br>Test class: com.qabrains.tests.URLTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.URLTests@14bee915</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyWishlistToggle()'><b>verifyWishlistToggle</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>8</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 9, , , Email is a required field
+Password is a required field</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCurrencySymbolDisplayed()'><b>verifyCurrencySymbolDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyTotalLabelDisplayed()'><b>verifyTotalLabelDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>16</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyAddToCartButtonClickable()'><b>verifyAddToCartButtonClickable</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.FooterTests.verifySocialMediaLinks()'><b>verifySocialMediaLinks</b><br>Test class: com.qabrains.tests.FooterTests</td>
+<td></td>
+<td>9</td>
+<td>com.qabrains.tests.FooterTests@5be46f9d</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyProductPriceDisplayed()'><b>verifyProductPriceDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutCompleteTests.verifyContinueShoppingButtonDisplayedAndEnabled()'><b>verifyContinueShoppingButtonDisplayedAndEnabled</b><br>Test class: com.qabrains.tests.CheckoutCompleteTests</td>
+<td></td>
+<td>26</td>
+<td>com.qabrains.tests.CheckoutCompleteTests@172b013</td></tr>
+<tr>
+<td title='com.qabrains.tests.EndToEndTests.verifyMultipleProductsPurchaseFlow()'><b>verifyMultipleProductsPurchaseFlow</b><br>Test class: com.qabrains.tests.EndToEndTests</td>
+<td></td>
+<td>8</td>
+<td>com.qabrains.tests.EndToEndTests@2796aeae</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyAllProductDetailsPagesLoaded()'><b>verifyAllProductDetailsPagesLoaded</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>18</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyMultiplePlusClicks()'><b>verifyMultiplePlusClicks</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyRepeatedLoginAndLogout()'><b>verifyRepeatedLoginAndLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>21</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyDefaultOrderByValue()'><b>verifyDefaultOrderByValue</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingDropdownSearch()'><b>verifySortingDropdownSearch</b><br>Test class: com.qabrains.tests.HomePageTests<br>Parameters: 6, High, High to Low (Price)</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyTotalPriceDisplayed()'><b>verifyTotalPriceDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.FooterTests.verifyQATopicLinks()'><b>verifyQATopicLinks</b><br>Test class: com.qabrains.tests.FooterTests</td>
+<td></td>
+<td>9</td>
+<td>com.qabrains.tests.FooterTests@5be46f9d</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyOrderByDropdownOpens()'><b>verifyOrderByDropdownOpens</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyMinusButtonDecreasesQuantity()'><b>verifyMinusButtonDecreasesQuantity</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>27</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyQuantityFieldIsReadOnly()'><b>verifyQuantityFieldIsReadOnly</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyPasswordFieldDisplayed()'><b>verifyPasswordFieldDisplayed</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationPageDisplayed()'><b>verifyCheckoutInformationPageDisplayed</b><br>Test class: com.qabrains.tests.CheckoutTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyBackToProductsLinkDisplayed()'><b>verifyBackToProductsLinkDisplayed</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyFirstProductCanBeRemoved()'><b>verifyFirstProductCanBeRemoved</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>28</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutCompleteTests.verifyThankYouMessageDisplayed()'><b>verifyThankYouMessageDisplayed</b><br>Test class: com.qabrains.tests.CheckoutCompleteTests</td>
+<td></td>
+<td>8</td>
+<td>com.qabrains.tests.CheckoutCompleteTests@172b013</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 9, test@qabrains.com, Password123, aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, Smith, 560001, Accepted, </td>
+<td></td>
+<td>9</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.URLTests.verifyURLAfterLogin()'><b>verifyURLAfterLogin</b><br>Test class: com.qabrains.tests.URLTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.URLTests@14bee915</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyDirectCheckoutAccessAfterLogout()'><b>verifyDirectCheckoutAccessAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyProductCanBeAddedToCart()'><b>verifyProductCanBeAddedToCart</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>8</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyDefaultQuantityIsOne()'><b>verifyDefaultQuantityIsOne</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyProductsDisplayed()'><b>verifyProductsDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>41</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyQuantityLabelDisplayed()'><b>verifyQuantityLabelDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>25</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCartRetainsProductsAfterContinueShopping()'><b>verifyCartRetainsProductsAfterContinueShopping</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.URLTests.verifyHTTPS()'><b>verifyHTTPS</b><br>Test class: com.qabrains.tests.URLTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.URLTests@14bee915</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyPageRefreshAfterLogout()'><b>verifyPageRefreshAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.URLTests.invalidURL()'><b>invalidURL</b><br>Test class: com.qabrains.tests.URLTests</td>
+<td></td>
+<td>1</td>
+<td>com.qabrains.tests.URLTests@14bee915</td></tr>
+<tr>
+<td title='com.qabrains.tests.SecurityTests.verifyAuthenticationBasedNavigation()'><b>verifyAuthenticationBasedNavigation</b><br>Test class: com.qabrains.tests.SecurityTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.SecurityTests@1efe439d</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyLoginAgainAfterLogout()'><b>verifyLoginAgainAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.FooterTests.verifyCopyright()'><b>verifyCopyright</b><br>Test class: com.qabrains.tests.FooterTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.FooterTests@5be46f9d</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyMultipleMinusClicks()'><b>verifyMultipleMinusClicks</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 11, test@qabrains.com, Password123, John, O'Connor, 560001, Accepted, </td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 10, test@qabrains.com, Password123, John, aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, 560001, Accepted, </td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyCurrentURL()'><b>verifyCurrentURL</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyLogoDisplayed()'><b>verifyLogoDisplayed</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyBrowserBackAfterLogout()'><b>verifyBrowserBackAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>9</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyPlusButtonDisplayed()'><b>verifyPlusButtonDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>10</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyDirectProductDetailsAccessAfterLogout()'><b>verifyDirectProductDetailsAccessAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyDirectCartAccessAfterLogout()'><b>verifyDirectCartAccessAfterLogout</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyPaymentInformationDisplayed()'><b>verifyPaymentInformationDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyProductDetailsPageLoaded()'><b>verifyProductDetailsPageLoaded</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 4, test@qabrains.com, Password123, John, Smith, 560001, Overview page opens, </td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyQuantityResetsAfterReopeningProduct()'><b>verifyQuantityResetsAfterReopeningProduct</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyMultiplePlusClicks()'><b>verifyMultiplePlusClicks</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyMinusButtonDisplayed()'><b>verifyMinusButtonDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyNoProductsDisplayedAfterRemovingAllProducts()'><b>verifyNoProductsDisplayedAfterRemovingAllProducts</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>31</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyProductRemovedFromCart()'><b>verifyProductRemovedFromCart</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyQuantityDoesNotGoBelowOne()'><b>verifyQuantityDoesNotGoBelowOne</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyProductCountAfterRemovingProduct()'><b>verifyProductCountAfterRemovingProduct</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>25</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCartBadgeAfterRemovingAllProducts()'><b>verifyCartBadgeAfterRemovingAllProducts</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>25</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyLogout()'><b>verifyLogout</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>8</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCancelRemove()'><b>verifyCancelRemove</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>19</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyCartPageDisplayed()'><b>verifyCartPageDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 4, invalid@qabrains.com, Password123, Password matched but email is incorrect.</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCancelButtonDisplayed()'><b>verifyCancelButtonDisplayed</b><br>Test class: com.qabrains.tests.CheckoutTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifyProductCanBeRemovedFromWishlist()'><b>verifyProductCanBeRemovedFromWishlist</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>7</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyLogoutOptionEnabledAndClickable()'><b>verifyLogoutOptionEnabledAndClickable</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifySortingOptionsDisplayed()'><b>verifySortingOptionsDisplayed</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyLastNameFieldDisplayedAndEnabled()'><b>verifyLastNameFieldDisplayedAndEnabled</b><br>Test class: com.qabrains.tests.CheckoutTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyLogoutOptionHiddenOnLoginPage()'><b>verifyLogoutOptionHiddenOnLoginPage</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyFirstNameFieldDisplayedAndEnabled()'><b>verifyFirstNameFieldDisplayedAndEnabled</b><br>Test class: com.qabrains.tests.CheckoutTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.WishlistTests.verifyWishlistIconClickable()'><b>verifyWishlistIconClickable</b><br>Test class: com.qabrains.tests.WishlistTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.WishlistTests@59a008ba</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyEmptyCartMessageDisplayed()'><b>verifyEmptyCartMessageDisplayed</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>34</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 2, practice@qabrains.com, Password123, Login successful</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyContinueShoppingNavigation()'><b>verifyContinueShoppingNavigation</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyCheckoutOverviewPageDisplayed()'><b>verifyCheckoutOverviewPageDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>6</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyProductPricesDisplayed()'><b>verifyProductPricesDisplayed</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyFinishButtonDisplayedAndEnabled()'><b>verifyFinishButtonDisplayedAndEnabled</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+<tr>
+<td title='com.qabrains.tests.ProductDetailsTests.verifySelectedQuantityCanBeAddedToCart()'><b>verifySelectedQuantityCanBeAddedToCart</b><br>Test class: com.qabrains.tests.ProductDetailsTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.ProductDetailsTests@30c93896</td></tr>
+<tr>
+<td title='com.qabrains.tests.LogoutTests.verifyLogoutAtDifferentZoomLevels()'><b>verifyLogoutAtDifferentZoomLevels</b><br>Test class: com.qabrains.tests.LogoutTests</td>
+<td></td>
+<td>16</td>
+<td>com.qabrains.tests.LogoutTests@56673b2c</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 1, test@qabrains.com, Password123, Login successful</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyProductCardsDisplayed()'><b>verifyProductCardsDisplayed</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyLogoClick()'><b>verifyLogoClick</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.CartManagementTests.verifyTotalCalculation()'><b>verifyTotalCalculation</b><br>Test class: com.qabrains.tests.CartManagementTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.CartManagementTests@338c99c8</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginDataDrivenTest.verifyLoginUsingExcel()'><b>verifyLoginUsingExcel</b><br>Test class: com.qabrains.tests.LoginDataDrivenTest<br>Parameters: 6, wrong@qabrains.com, WrongPassword123, Neither email nor password matched</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.LoginDataDrivenTest@68702e03</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyEmailFieldDisplayedAndDisabled()'><b>verifyEmailFieldDisplayedAndDisabled</b><br>Test class: com.qabrains.tests.CheckoutTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyLoginUsingEnterKey()'><b>verifyLoginUsingEnterKey</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>2</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.HomePageTests.verifyAllAddToCartButtonsDisplayed()'><b>verifyAllAddToCartButtonsDisplayed</b><br>Test class: com.qabrains.tests.HomePageTests</td>
+<td></td>
+<td>3</td>
+<td>com.qabrains.tests.HomePageTests@2421cc4</td></tr>
+<tr>
+<td title='com.qabrains.tests.LoginTests.verifyLoginButtonDisplayed()'><b>verifyLoginButtonDisplayed</b><br>Test class: com.qabrains.tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>com.qabrains.tests.LoginTests@3f91b517</td></tr>
+<tr>
+<td title='com.qabrains.tests.WishlistTests.verifyWishlistRemoveSuccessMessage()'><b>verifyWishlistRemoveSuccessMessage</b><br>Test class: com.qabrains.tests.WishlistTests</td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.WishlistTests@59a008ba</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutTests.verifyCheckoutInformationUsingExcel()'><b>verifyCheckoutInformationUsingExcel</b><br>Test class: com.qabrains.tests.CheckoutTests<br>Parameters: 18, test@qabrains.com, Password123, John, Smith, 560001, Keyboard navigation, </td>
+<td></td>
+<td>4</td>
+<td>com.qabrains.tests.CheckoutTests@21ba0741</td></tr>
+<tr>
+<td title='com.qabrains.tests.FooterTests.verifyQuickLinks()'><b>verifyQuickLinks</b><br>Test class: com.qabrains.tests.FooterTests</td>
+<td></td>
+<td>11</td>
+<td>com.qabrains.tests.FooterTests@5be46f9d</td></tr>
+<tr>
+<td title='com.qabrains.tests.CheckoutOverviewTests.verifyProductImageDisplayed()'><b>verifyProductImageDisplayed</b><br>Test class: com.qabrains.tests.CheckoutOverviewTests</td>
+<td></td>
+<td>5</td>
+<td>com.qabrains.tests.CheckoutOverviewTests@58ce9668</td></tr>
+</table><p>
+</body>
+</html>

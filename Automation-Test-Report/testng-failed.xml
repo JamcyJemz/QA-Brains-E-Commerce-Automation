@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [QABrains Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Chrome URL Tests(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.qabrains.tests.CheckoutTests">
+        <methods>
+          <include name="initialize"/>
+          <include name="tearDown"/>
+          <include name="closeExcel"/>
+          <include name="setup"/>
+          <include name="verifyCheckoutInformationUsingExcel" invocation-numbers="0 1 2 4 5 6 7 11 12 13 14 15"/>
+        </methods>
+      </class> <!-- com.qabrains.tests.CheckoutTests -->
+      <class name="com.qabrains.tests.LogoutTests">
+        <methods>
+          <include name="initialize"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="verifyLogoutUsingKeyboardNavigation"/>
+        </methods>
+      </class> <!-- com.qabrains.tests.LogoutTests -->
+      <class name="com.qabrains.tests.HomePageTests">
+        <methods>
+          <include name="verifySortingDropdownSearch" invocation-numbers="1 6 7"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="initialize"/>
+        </methods>
+      </class> <!-- com.qabrains.tests.HomePageTests -->
+      <class name="com.qabrains.tests.LoginDataDrivenTest">
+        <methods>
+          <include name="verifyLoginUsingExcel" invocation-numbers="9 10"/>
+          <include name="resetApplication"/>
+          <include name="initialize"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.qabrains.tests.LoginDataDrivenTest -->
+    </classes>
+  </test> <!-- Chrome URL Tests(failed) -->
+</suite> <!-- Failed suite [QABrains Suite] -->
